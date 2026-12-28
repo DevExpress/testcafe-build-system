@@ -15,3 +15,4 @@ runs:
       with:
         name: matrix-status-${{ inputs.job-id }}
         path: matrix-status-${{ inputs.job-id }}.txt
+        overwrite: true
